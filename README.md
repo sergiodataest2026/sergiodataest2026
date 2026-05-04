@@ -1,16 +1,24 @@
-## Hi there 👋
+I am a Data Science student at Eduvos and a Data Science Practitioner at Publicis Groupe. I am focused on building strong skills in data analysis, statistics, and real-world business problem solving using data.
 
-<!--
-**sergiodataest2026/sergiodataest2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Currently I Am Working On
+- Developing data analysis and machine learning projects
+- Improving my skills in Python and SQL
+- Applying data science techniques to marketing and business datasets
+- Building a strong portfolio of real-world projects
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I Use
+- Python (Pandas, NumPy, Matplotlib, Scikit-learn)
+- SQL (Data querying and analysis)
+- Excel (Data cleaning and reporting)
+- Power BI (Data visualization and dashboards)
+- Git & GitHub (Version control and project management)
+
+---
+
+## How to Reach Me
+- LinkedIn: 
+- Email: (sergiowilliams765@gmail.com)
+
+---
